@@ -1,3 +1,4 @@
+#Inheritance in OOP
 class Vehicle:
     def __init__(self, brand, model, year):
         self.brand = brand
